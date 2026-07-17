@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="FrmAnaEkran.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmAsilar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmGiris.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmHayvanlar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmHizmetler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmKullanicilar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmLoglar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmOdemeler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmRandevular.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmRaporlar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmSahipler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmTedaviler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
